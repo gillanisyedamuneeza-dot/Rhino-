@@ -1,0 +1,6 @@
+{
+  "name": "MDCAT 2026 PMDC Study Companion",
+  "description": "Completely offline study guide, interactive syllabus checklists, customized quiz generator, and performance analytics for MDCAT 2026 preparation according to PMDC syllabus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
